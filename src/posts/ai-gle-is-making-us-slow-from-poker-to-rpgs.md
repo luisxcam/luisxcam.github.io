@@ -12,11 +12,11 @@ excerpt: "Agile ceremonies were designed to manage human developers, but in the 
 
 My manager has recently asked me to refactor our automation framework, and I have had a bone to pick with the framework for a while, tons of ideas have come to mind about what things we should change and now it's a golden opportunity to do so, I've got Claude and Unlimited Tokens (for now...), what could go wrong?
 
-![Teams Meeting Starts|sm|center](blog/aigle-is-making-slow/teams_meeting_starts.png)
+![Teams Meeting Starts|sm|center](/blog/aigle-is-making-slow/teams_meeting_starts.png)
 
 30 minutes in, and I am already feeling sluggish. I should get a coffee. Ok, quick power snack, I am more than ready to go, next meeting is in 1 hour, nothing could go wrong now!
 
-![Unread Outlook Emails|sm|center](blog/aigle-is-making-slow/outlook_notifications.png)
+![Unread Outlook Emails|sm|center](/blog/aigle-is-making-slow/outlook_notifications.png)
 
 Right, right. I've got a delayed training, Prod is on fire, people are asking questions, PR Approval here, PR Approval there, and there's 10 more meetings planned. With that out of the way is time for, that next meeting that I noticed an hour ago.
 

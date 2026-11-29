@@ -141,6 +141,7 @@ vite.config.ts.timestamp-*
 # Playwright MCP snapshots / screenshots
 .playwright-mcp/
 *.png
+!/public/**/*.png
 
 # Copilot CLI skill cache
 .claude/

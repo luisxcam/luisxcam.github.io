@@ -1,5 +1,6 @@
 ---
 slug: "why-rust-is-the-djent-of-programming-languages"
+unlisted: true
 title: "WHY RUST IS THE DJENT OF PROGRAMMING LANGUAGES"
 date: "2026-03-10"
 tags: ["rust", "opinion"]

@@ -5,5 +5,6 @@ export interface BlogPost {
   tags: string[];
   excerpt: string;
   coverImage?: string;
+  unlisted?: boolean;
   body: string;
 }

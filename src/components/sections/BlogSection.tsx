@@ -37,7 +37,7 @@ const BlogSection = ({ slug }: BlogSectionProps) => {
         </p>
       )}
 
-      {posts?.map((post) => (
+      {posts?.filter((post) => !post.unlisted).map((post) => (
         <article
           key={post.slug}
           onClick={() => navigate(`/blog/${post.slug}`)}

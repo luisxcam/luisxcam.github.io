@@ -40,6 +40,7 @@ export function getAllPosts(): BlogPost[] {
         tags: data.tags as string[],
         excerpt: data.excerpt as string,
         coverImage: data.coverImage as string | undefined,
+        unlisted: data.unlisted === "true",
         body: content.trim(),
       };
     })

@@ -55,9 +55,11 @@ date: "YYYY-MM-DD"
 tags: ["tag1", "tag2"]
 excerpt: "Short description"
 coverImage: "/path/to/image.jpg"  # optional
+unlisted: true  # optional; hide from the blog list while keeping the direct URL available
 ---
 ```
 Posts are sorted by `date` descending automatically.
+Unlisted posts are not private: their contents remain public and included in the site.
 
 **Tests**: Colocated with source files (`*.test.ts` / `*.test.tsx`). Use `@testing-library/react` + `vitest`. Setup file: `src/test/setup.ts`. E2E tests (Playwright) go in `e2e/` and require the preview server running at `localhost:8080`.
 

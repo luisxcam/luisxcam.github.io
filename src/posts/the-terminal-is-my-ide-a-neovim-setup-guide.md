@@ -1,5 +1,6 @@
 ---
 slug: "the-terminal-is-my-ide-a-neovim-setup-guide"
+unlisted: true
 title: "THE TERMINAL IS MY IDE: A NEOVIM SETUP GUIDE"
 date: "2026-01-15"
 tags: ["neovim", "tooling"]

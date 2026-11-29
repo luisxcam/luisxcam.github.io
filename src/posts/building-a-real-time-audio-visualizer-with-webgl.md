@@ -1,5 +1,6 @@
 ---
 slug: "building-a-real-time-audio-visualizer-with-webgl"
+unlisted: true
 title: "BUILDING A REAL-TIME AUDIO VISUALIZER WITH WEBGL"
 date: "2026-02-22"
 tags: ["webgl", "audio", "tutorial"]

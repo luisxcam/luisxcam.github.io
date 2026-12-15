@@ -31,6 +31,10 @@ Jocelyn Murphy’s session was a reminder not to constrain our imagination. *Age
 
 That is a lot to take in. But one idea from *Agents Among Us* deserves its own section.
 
+![Audience members listening at Toronto Tech Week](/blog/ttw2026/ttw202605%20%282%29.jpg)
+
+*That's me taking notes, trying to capture the genius in the room.*
+
 ## What Happens When AI Prompts Us?
 
 We have spent a lot of time learning how to prompt AI. We describe what we want, submit the prompt, wait for an answer, and decide what to do next.

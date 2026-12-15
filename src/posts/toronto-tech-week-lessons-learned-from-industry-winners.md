@@ -61,7 +61,7 @@ As developers, we must understand the product we maintain and be able to speak a
 
 Why? Because when we need to expedite a change or identify an issue, our collaboration with AI becomes far more valuable if we know what we are looking at. The agent can help us investigate and move faster, but we need the context to guide it and judge the result.
 
-AI is a powerful assistant. It is not an excuse to become a stranger to our own product.
+`AI is a powerful assistant. It is not an excuse to become a stranger to our own product.`
 
 ## Playing to Win
 
